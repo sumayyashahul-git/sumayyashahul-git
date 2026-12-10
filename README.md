@@ -134,9 +134,11 @@ I'm **PMP** and **CSM** certified, and I'm working toward **Solution Architect**
  
 <div align="center">
  
-![Sumayya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sumayyashahul-git&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="100%" />
  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sumayyashahul-git&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="180" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" height="180" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" height="180" />
  
 </div>
  
